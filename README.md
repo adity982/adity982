@@ -27,15 +27,27 @@ An evidence-first career workspace for resume tailoring, saved job targets, appl
 
 The product is designed to avoid fabricated claims and black-box resume scoring. AI suggestions stay reviewable and are grounded in job-description and resume evidence.
 
-## Recently shipped
+## Current public builds
+
+### [GitContext](https://github.com/adity982/GitContext)
+
+An evidence-first local RAG copilot for source code, Git history, and pull requests. Retrieval-only output is the safe default; generated answers are opt-in and keep immutable source links visible.
+
+- hybrid lexical and semantic retrieval across code and repository history
+- a checked browser demo with real source-linked output
+- 13 regression tests plus hosted compile and test validation
+
+### [ForgeCare Live Gateway](https://github.com/adity982/forgecare-live-gateway)
+
+An authenticated, fail-closed bridge for a laptop-hosted AI inspection prototype, with a [live public demo](https://forgecare-ai-live.onrender.com) and a public application-source snapshot.
+
+- Ed25519 bridge authentication; no operational records, photos, passwords, or model weights stored on the public gateway
+- Node 20/22 CI covering offline health and fail-closed `503` behavior
+- explicit research, dataset, and local-only model limitations instead of production claims
 
 ### [GitHub Profile Analyzer API](https://github.com/adity982/github-profile-analyzer)
 
-A Node.js and MySQL API that turns public GitHub data into portfolio signals such as original-vs-forked work, language diversity, recent activity, stars, forks, and profile completeness.
-
-- deterministic regression tests with no live GitHub or database dependency
-- GitHub Actions coverage on Node.js 18, 20, and 22
-- synthetic example response for evaluating the API before setup
+A Node.js and MySQL API that turns public GitHub data into portfolio signals. It includes deterministic regression tests, Node 18/20/22 CI, and a synthetic example response for evaluating the API before setup.
 
 ## What I'm optimizing for
 
