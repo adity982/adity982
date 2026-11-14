@@ -39,7 +39,7 @@ An evidence-first local RAG copilot for source code, Git history, and pull reque
 
 ### [ForgeCare Live Gateway](https://github.com/adity982/forgecare-live-gateway)
 
-An authenticated, fail-closed bridge for a laptop-hosted AI inspection prototype, with a [live public demo](https://forgecare-ai-live.onrender.com) and a public application-source snapshot.
+An authenticated, fail-closed bridge for a laptop-hosted AI inspection prototype, with a [stable public gateway](https://forgecare-ai-live.onrender.com), a public application-source snapshot, and a verified [v1.0.0 release](https://github.com/adity982/forgecare-live-gateway/releases/tag/v1.0.0).
 
 - Ed25519 bridge authentication; no operational records, photos, passwords, or model weights stored on the public gateway
 - Node 20/22 CI covering offline health and fail-closed `503` behavior
@@ -58,7 +58,7 @@ A Node.js and MySQL API that turns public GitHub data into portfolio signals. It
 
 ## Recent open-source work
 
-- [Plonk #103](https://github.com/ostapondo/Plonk/pull/103) — added CLI version output for the MCP server
+- [Abstractify #77](https://github.com/vansh7nvc/Abstractify/pull/77) — built a merged five-agent research orchestrator with staged parallel execution, JSON/SSE responses, memory retrieval, tests, and documentation
 - [Palinode #89](https://github.com/phasespace-labs/palinode/pull/89) — aligned Click aliases with command discovery and help behavior
 - [PARTHA #286](https://github.com/Second-Origin/PARTHA/pull/286) — improved accessible names for repository row actions
 
