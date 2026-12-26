@@ -58,6 +58,7 @@ A Node.js and MySQL API that turns public GitHub data into portfolio signals. It
 
 ## Recent open-source work
 
+- [shadcn-labs.com #23](https://github.com/shadcn-labs/shadcn-labs.com/pull/23) — added agent-facing Markdown routes and discovery metadata, then iterated through review to preserve skill references and correct content negotiation
 - [ResearchQuest #1612](https://github.com/Arudchayan/ResearchQuest/pull/1612) — contributed the existing-paper lookup and clear link confirmation carried forward from [#1196](https://github.com/Arudchayan/ResearchQuest/pull/1196), preventing promotion from silently creating a duplicate after lookup errors
 - [WordPress AI #1162](https://github.com/WordPress/ai/pull/1162) — added filter-gated public C2PA verification URLs with privacy guards, URL validation, integration coverage, and operator-facing documentation
 - [Abstractify #77](https://github.com/vansh7nvc/Abstractify/pull/77) — built a merged five-agent research orchestrator with staged parallel execution, JSON/SSE responses, memory retrieval, tests, and documentation
