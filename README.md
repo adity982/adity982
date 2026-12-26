@@ -29,13 +29,21 @@ The product is designed to avoid fabricated claims and black-box resume scoring.
 
 ## Current public builds
 
+### [Perkbook Receipt Wallet](https://github.com/adity982/perkbook-receipt-wallet)
+
+An offline-first receipt wallet for Android, iOS, and the web. It keeps purchase records on the user's device, surfaces monthly/category spending, flags likely duplicates, and exports a CSV ledger.
+
+- [live web demo](https://adity982.github.io/perkbook-receipt-wallet/) with a clearly marked sample record and no account required
+- [Android v0.1.2 evaluation build](https://github.com/adity982/perkbook-receipt-wallet/releases/tag/v0.1.2) with an explicit sideload/debug boundary
+- TypeScript checks, domain tests, web export, Pages deployment, and Android APK builds validated in GitHub Actions
+
 ### [GitContext](https://github.com/adity982/GitContext)
 
 An evidence-first local RAG copilot for source code, Git history, and pull requests. Retrieval-only output is the safe default; generated answers are opt-in and keep immutable source links visible.
 
 - hybrid lexical and semantic retrieval across code and repository history
 - a checked browser demo with real source-linked output
-- 13 regression tests plus hosted compile and test validation
+- 15 regression tests plus hosted compile and test validation
 
 ### [ForgeCare Live Gateway](https://github.com/adity982/forgecare-live-gateway)
 
